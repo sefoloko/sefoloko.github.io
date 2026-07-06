@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible"content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Website</title>
+    <title>Thato Sefoloko | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/3f0f18ce5e.js" crossorigin="anonymous"></script>
 </head>
@@ -17,129 +19,267 @@
                     <li><a href="#header">Home</a></li>
                     <li><a href="#About">About</a></li>
                     <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact" class="nav-cta">Contact</a></li>
                     <i class="fa-solid fa-square-xmark" onclick="closemenu()"></i>
                 </ul>
-                <i class="fa-solid fa-bars" onclick="openmenu()"></i> 
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
             </nav>
-            <div class="header-text">
-                <p>SOC Analysis/Network Administrator</p>
-                <h1>Hi,I'm <span>Thato</span><br>Sefoloko, a computer science graduate </h1>
+            <div class="header-content">
+                <div class="header-text">
+                    <p class="eyebrow">SOC Analyst &middot; Network Administrator &middot; Pentesting Business Owner</p>
+                    <h1>Hi, I'm <span>Thato</span><br>Sefoloko</h1>
+                    <p class="header-sub">Based in Qacha's Nek, Lesotho &mdash; securing networks and finding vulnerabilities before attackers do.</p>
+                    <div class="header-btns">
+                        <a href="#contact" class="btn">Hire me</a>
+                        <a href="images/Thato Sefoloko CV.pdf" download class="btn btn-outline">Download CV</a>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://web.facebook.com/profile.php?id=61568433416215"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/kenny_thato/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/sefoloko-thatokenny-2b1480191"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://x.com/thato_kenny_?t=548dxnV4P_vJIeN9k7rIwQ&s=09"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="header-image">
+                    <img src="images/me.jpg" alt="Thato Sefoloko">
+                </div>
             </div>
         </div>
     </div>
-    
+
     <div id="About">
         <div class="container">
+            <p class="section-label">About</p>
+            <h1 class="sub-title">Who I am</h1>
             <div class="row">
                 <div class="about-col-1">
-                    <img src="images/me.jpg">
+                    <img src="images/me.jpg" alt="Thato Sefoloko">
                 </div>
                 <div class="about-col-2">
-                    <h1 class="sub-title">About me</h1>
-                    <p>Proficient in Cisco networking technologies, including routers, switches, and firewalls. Experienced in configuring and maintaining Windows and Linux servers, as well as Active Directory and DNS. Skilled in network monitoring and troubleshooting, with a strong understanding of network protocols and security best practices.A highly motivated and results-oriented network administrator with 2+ years of experience in designing, implementing, and maintaining robust and secure network infrastructure. Proven ability to troubleshoot complex network issues, optimize performance, and ensure seamless user experience. Passionate about staying current with the latest network technologies and security best practices.</p>
+                    <p>Proficient in Cisco networking technologies, including routers, switches, and firewalls. Experienced in configuring and maintaining Windows and Linux servers, as well as Active Directory and DNS. Skilled in network monitoring and troubleshooting, with a strong understanding of network protocols and security best practices. A highly motivated and results-oriented network administrator with 2+ years of experience in designing, implementing, and maintaining robust and secure network infrastructure. Proven ability to troubleshoot complex network issues, optimize performance, and ensure seamless user experience. Owner of a penetration testing business offering network analysis, vulnerability assessments, and security audits to help organizations identify and fix weaknesses before attackers can exploit them.</p>
                     <div class="tab-titles">
-                        <p class="tab-links active-link"onclick="opentab('skills')">Skills</p>
-                        <p class="tab-links"onclick="opentab('experience')">Experience</p>
-                        <p class="tab-links"onclick="opentab('education')">Education</p>
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
                     </div>
-                    <div class="tab-contents active-tab"id="skills">
+                    <div class="tab-contents active-tab" id="skills">
                         <ul>
-                            <li><span>SOC analysist</span><br>Priviledge escalation,SIEMS,Network Pentesting , WEB enumaration ,access control</li>
-                            <li><span>Network Andministrator</span><br>SIP,DNS,AD,DHCP,Firewall,Servers,Switches,Cabling,Babylon</li>
-                            <li><span>Programmer</span><br>DBM,coding,code management,</li>
+                            <li><span>SOC Analyst</span><br>Privilege escalation, SIEMs, network pentesting, web enumeration, access control</li>
+                            <li><span>Network Administrator</span><br>SIP, DNS, AD, DHCP, Firewalls, Servers, Switches, Cabling</li>
+                            <li><span>Pentesting Business Owner</span><br>Network analysis, vulnerability assessments, penetration testing, security audits, client reporting</li>
+                            <li><span>Programmer</span><br>Database management, coding, code management</li>
                         </ul>
                     </div>
-                    <div class="tab-contents"id="experience">
+                    <div class="tab-contents" id="experience">
                         <ul>
-                            <li><span>IT Technician</span><br>Working in IT infrustrature and IT Security at Letseng diamonds </li>
-                            
+                            <li><span>IT Technician</span><br>Working in IT infrastructure and IT security at Letseng Diamonds</li>
                         </ul>
                     </div>
-                    <div class="tab-contents"id="education">
+                    <div class="tab-contents" id="education">
                         <ul>
                             <li><span>National University of Lesotho</span><br>Bachelor's Degree in Computer Science</li>
-                            
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    
+
     <div id="services">
         <div class="container">
+            <p class="section-label">What I offer</p>
             <h1 class="sub-title">My services</h1>
             <div class="services-list">
                 <div>
-                    <i class="fa-solid fa-code"></i>
-                    <h2>IT Tech</h2>
-                    <p>Cabling,Configuration,Training,Help-desk</p>
-                    <a href="#">learn more</a>
+                    <i class="fa-solid fa-user-secret"></i>
+                    <h2>Pentesting Business</h2>
+                    <p>Owner-operated penetration testing services: network vulnerability assessments, web app testing, and security audits for businesses.</p>
+                    <a href="#contact">learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div>
                     <i class="fa-solid fa-network-wired"></i>
                     <h2>Network Analysis</h2>
-                    <p>Troubleshooting,Network Optimazation,Network Design</p>
-                    <a href="#">learn more</a>
+                    <p>Troubleshooting, network optimization, and network design for reliable, high-performing infrastructure.</p>
+                    <a href="#contact">learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <div>
                     <i class="fa-solid fa-shield-halved"></i>
-                    <h2>cyber Security</h2>
-                    <p>Penetration Testing, Digital forensics in Windows,Indrude,Intrusion Detection</p>
-                    <a href="#">learn more</a>
+                    <h2>Cyber Security</h2>
+                    <p>Penetration testing, digital forensics on Windows, intrusion detection, and intrusion prevention.</p>
+                    <a href="#contact">learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>IT Tech</h2>
+                    <p>Cabling, configuration, training, and help-desk support for teams and organizations.</p>
+                    <a href="#contact">learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
     </div>
 
-
-
     <div id="portfolio">
         <div class="container">
-            <h1 class="sub-title">My Work</h1>
+            <p class="section-label">Portfolio</p>
+            <h1 class="sub-title">My work</h1>
             <div class="work-list">
                 <div class="work">
-                    <img src="images/p3.jpg" >
+                    <img src="images/p3.jpg" alt="Network scanning">
                     <div class="layer">
                         <h3>Network scanning</h3>
-                        <p></p>
                         <a href="#"><i class="fa-solid fa-circle-check"></i></a>
                     </div>
                 </div>
                 <div class="work">
-                    <img src="images/p2.jpg" >
+                    <img src="images/p2.jpg" alt="Troubleshooting">
                     <div class="layer">
                         <h3>Troubleshooting</h3>
-                        <p></p>
                         <a href="#"><i class="fa-solid fa-circle-check"></i></a>
                     </div>
                 </div>
                 <div class="work">
-                    <img src="images/p1.jpg" >
+                    <img src="images/p1.jpg" alt="Networking">
                     <div class="layer">
-                    <h3>Networking</h3>
-                    <p></p>
-                    <a href=""><i class="fa-solid fa-circle-check"></i></a>
-                </div>
+                        <h3>Networking</h3>
+                        <a href="#"><i class="fa-solid fa-circle-check"></i></a>
+                    </div>
                 </div>
             </div>
-            <a href="www.linkedin.com/in/sefoloko-thatokenny-2b1480191  " class="btn">see more</a>
+            <a href="https://www.linkedin.com/in/sefoloko-thatokenny-2b1480191" class="btn" target="_blank">see more</a>
+        </div>
+    </div>
+
+    <div id="certifications">
+        <div class="container">
+            <p class="section-label">Credentials</p>
+            <h1 class="sub-title">Licenses &amp; certifications</h1>
+            <div class="cert-list">
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Fortinet Certified Associate Cybersecurity</h2>
+                    <p class="cert-issuer">Fortinet</p>
+                    <p class="cert-date">Issued Jan 2026 &middot; Expires Jan 2028</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Linux Network Administrator</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued Mar 2026</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>SANCS</h2>
+                    <p class="cert-issuer">Netherlands Cyber Security School</p>
+                    <p class="cert-date">Issued Apr 2026</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>AWS Educate Networking - Training Badge</h2>
+                    <p class="cert-issuer">Amazon Web Services (AWS)</p>
+                    <p class="cert-date">Issued Mar 2026</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Ethical Hacker</h2>
+                    <p class="cert-issuer">Cisco</p>
+                    <p class="cert-date">Issued Feb 2026</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Participate Safely and Responsibly Online</h2>
+                    <p class="cert-issuer">Vodacom Lesotho</p>
+                    <p class="cert-date">Issued Mar 2026</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Communicate Online</h2>
+                    <p class="cert-issuer">Vodacom Lesotho</p>
+                    <p class="cert-date">Issued Jul 2025</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Security Engineering and Cyber Risk</h2>
+                    <p class="cert-issuer">Cybrary</p>
+                    <p class="cert-date">Issued Aug 2025</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>AWS Educate Getting Started with Serverless</h2>
+                    <p class="cert-issuer">Amazon Web Services (AWS)</p>
+                    <p class="cert-date">Issued Aug 2025</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>AWS Educate Getting Started with Security</h2>
+                    <p class="cert-issuer">Amazon Web Services (AWS)</p>
+                    <p class="cert-date">Issued Aug 2025</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>CompTIA Security+ (Exam SY0-501)</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued Oct 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>JavaScript Essentials 2</h2>
+                    <p class="cert-issuer">Cisco</p>
+                    <p class="cert-date">Issued Sep 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>JavaScript Essentials 1</h2>
+                    <p class="cert-issuer">Cisco</p>
+                    <p class="cert-date">Issued Jul 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Diploma in Interconnecting Cisco Networking Devices Part 1 (ICND1) v3 CCNA</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued May 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>SQL Server for Data Analysis</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued Apr 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Data Entry Tools and Techniques</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued Apr 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>Diploma in Cyber Security</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued Feb 2024</p>
+                </div>
+                <div class="cert">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h2>NIST - Cyber Security Framework (CSF) Foundation</h2>
+                    <p class="cert-issuer">Alison</p>
+                    <p class="cert-date">Issued Nov 2023</p>
+                </div>
+            </div>
         </div>
     </div>
 
     <div id="contact">
         <div class="container">
+            <p class="section-label">Get in touch</p>
+            <h1 class="sub-title">Contact me</h1>
             <div class="row">
                 <div class="contact-left">
-                    <h1 class="sub-title">Contact me</h1>
                     <p><i class="fa-solid fa-envelope"></i>sefolokothatokenny@gmail.com</p>
                     <p><i class="fa-solid fa-phone"></i>+266 67156614</p>
                     <div class="social-icons">
                         <a href="https://web.facebook.com/profile.php?id=61568433416215"><i class="fa-brands fa-facebook"></i></a>
                         <a href="https://www.instagram.com/kenny_thato/"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="www.linkedin.com/in/sefoloko-thatokenny-2b1480191"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.linkedin.com/in/sefoloko-thatokenny-2b1480191"><i class="fa-brands fa-linkedin-in"></i></a>
                         <a href="https://x.com/thato_kenny_?t=548dxnV4P_vJIeN9k7rIwQ&s=09"><i class="fa-brands fa-x-twitter"></i></a>
                     </div>
                     <a href="images/Thato Sefoloko CV.pdf" download class="btn btn2">Download CV</a>
@@ -156,9 +296,9 @@
             </div>
         </div>
         <div class="copyright">
-            <p>copyright @Thato.Made with <i class="fa-solid fa-heart"></i></p>
+            <p>&copy; Thato Sefoloko. Made with <i class="fa-solid fa-heart"></i></p>
         </div>
-    </div> 
+    </div>
     <script>
 
         var tablinks=document.getElementsByClassName("tab-links")
@@ -189,12 +329,12 @@
         const scriptURL = 'https://script.google.com/macros/s/AKfycby3XfkcoZyfA9E8ESyC3aUnFmsm_Lei2AjsI3g69bG4_OtVU_1qFQCAyyCl3jS-WKKqQw/exec'
         const form = document.forms['submit-to-google-sheet']
         const msg=document.getElementById("msg")
-      
+
         form.addEventListener('submit', e => {
           e.preventDefault()
           fetch(scriptURL, { method: 'POST', body: new FormData(form)})
             .then(response => {
-                msg.innerHTML="messega send successfully"
+                msg.innerHTML="Message sent successfully"
                 setTimeout(function(){
                     msg.innerHTML=""
                 },5000)
@@ -204,4 +344,4 @@
         })
       </script>
 </body>
-</html> 
+</html>
