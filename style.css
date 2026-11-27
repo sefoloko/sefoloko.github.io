@@ -574,3 +574,52 @@ nav .fa-solid{
         font-size: 13px;
     }
 }
+
+
+/* Portfolio polish: accessibility, responsive layout and interaction */
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.skip-link{position:absolute;left:-9999px;top:12px;background:var(--accent);color:#fff;padding:12px 18px;z-index:999;border-radius:6px}
+.skip-link:focus{left:12px}
+nav ul{display:flex;align-items:center;gap:clamp(8px,1.1vw,18px)}
+nav ul li{margin:10px 8px}
+nav ul li a{font-size:14px}
+.logo{height:auto;max-height:72px;object-fit:contain}
+.header-content{padding-top:25px;padding-bottom:45px}
+.header-text h1{letter-spacing:-1.5px}
+.header-sub{line-height:1.8}
+.btn{cursor:pointer}
+.services-list>div,.cert{height:100%}
+.work img{aspect-ratio:4/3;height:auto}
+.layer{pointer-events:none}
+.layer a{pointer-events:auto}
+form input,form textarea{line-height:1.5}
+form textarea{resize:vertical;min-height:150px}
+#msg{min-height:24px}
+@media(max-width:1100px){
+  nav ul{gap:4px}
+  nav ul li{margin:8px 4px}
+  nav ul li a{font-size:13px}
+  .header-text h1{font-size:48px}
+}
+@media(max-width:900px){
+  nav ul{display:block}
+  .header-content{gap:28px}
+  .header-image{flex-basis:100%}
+  .about-col-1,.about-col-2{flex-basis:100%}
+  .about-col-1 img{max-width:360px;display:block;margin:0 auto}
+}
+@media(max-width:600px){
+  .container{padding-left:6%;padding-right:6%}
+  #About,#services,#portfolio,#certifications{padding:70px 0}
+  .header-text h1{font-size:clamp(34px,9vw,44px)}
+  .eyebrow{font-size:12px}
+  .header-btns{gap:12px}
+  .btn{padding:12px 24px}
+  .tab-titles{justify-content:space-between;gap:12px}
+  .tab-links{margin-right:0}
+  .services-list>div{padding:28px}
+  .cert-list{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
